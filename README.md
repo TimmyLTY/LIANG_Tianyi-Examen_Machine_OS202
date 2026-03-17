@@ -9,7 +9,7 @@ Ce dépôt contient Examen Machine du cours **OS202 - Systèmes Distribués et P
 - **Étape 3 : Pipeline Distribué (MPI)** (`step3_mpi_display.py`, `step3_bench.py`) : Architecture Producteur/Consommateur séparant le module d'affichage graphique (Rang 0) et le calcul lourd (Rang 1) à travers `mpi4py`.
 - **Étape 4 : Décomposition du Domaine Spatiale avec Ghost Cells** (`step4_mpi_parallel.py`) : Parallélisation distribuée de l'espace physique avec communication collective (`MPI_Allreduce`) et duplication par cellules frontalières.
 - **Scripts d'Analyse** (`plot_speedup.py`, `plot_mpi.py`) : Tracé des métriques de temps d'exécution et du surcoût de communication de MPI, résultats exportés dans le dossier `results/`.
-- **Rapport Scientifique** : Un bilan complet au format PDF.
+- **Rapport Scientifique** : Un bilan complet au format PDF **OS202_Examen_Rapport**.
 
 ## Pré-requis
 
